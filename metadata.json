@@ -1,0 +1,5 @@
+{
+  "name": "いただきます",
+  "description": "A web application for checking classroom availability on a campus map and making reservations for available rooms.",
+  "requestFramePermissions": []
+}
